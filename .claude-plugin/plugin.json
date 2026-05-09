@@ -1,0 +1,5 @@
+{
+  "name": "liltoon-extension-skill",
+  "description": "VRChat向けlilToon 2.x カスタム拡張シェーダー開発スキル。自然言語の機能要求からHLSL・lilblock・CustomInspector.csの全コンポーネントを生成する。",
+  "version": "1.0.0"
+}

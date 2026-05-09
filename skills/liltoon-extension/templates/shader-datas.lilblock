@@ -1,0 +1,28 @@
+ShaderName "Custom/MyShaderName"
+EditorName "MyNamespace.MyShaderInspector"
+
+// =============================================================================
+// lilCustomShaderDatas.lilblock テンプレート（lilToon 2.x）
+// 参照: https://lilxyzw.github.io/lilToon/ja_JP/dev/custom_shader_format.html
+// =============================================================================
+//
+// ShaderName  : Unityのシェーダー選択メニューに表示されるパス（スラッシュ区切りで階層化）
+//               例: "Custom/Avatar/BreathingShader"
+//
+// EditorName  : CustomInspector.cs で定義した完全修飾クラス名（名前空間付き）
+//               例: "lilToon.TemplateFullInspector"
+//               例: "MyCompany.Avatar.BreathingShaderInspector"
+//               ※ クラス名は CustomInspector.cs の namespace + class名 と一致させること
+//
+// Replace     : ファイル内の文字列を一括置換する（オプション）
+//               例: Replace "TemplateFull" "BreathingShader"
+//
+// InsertPassPre  "file.lilblock"        : パスの前にHLSLブロックを挿入
+// InsertPassPost "file.lilblock"        : パスの後にHLSLブロックを挿入
+// InsertUsePassPre "file.lilblock"      : UsePass の前に挿入
+// InsertPassPre "lite" "file.lilblock"  : "lite" バリアントのみに挿入
+// InsertPassPre "!lite" "file.lilblock" : "lite" 以外のバリアントに挿入
+//
+// ※ RenderType / Queue はこのファイルではなく、.lilcontainer ファイルの
+//   lilSubShaderTags {"RenderType" = "Opaque"} で指定する
+// =============================================================================

@@ -1,0 +1,43 @@
+[CustomShaderProperties]
+|// ─────────────────────────────────────────────────────────────────────────────
+|// カスタムシェーダープロパティ テンプレート
+|// ─────────────────────────────────────────────────────────────────────────────
+|// 構文: |_PropertyName ("Display Name", Type) = DefaultValue
+|// | (パイプ) はこのフォーマットに必要なプレフィックス
+|// ─────────────────────────────────────────────────────────────────────────────
+|
+|// ─ 機能スイッチ（キーワードを生成しない float 方式）─────────────────────────
+|_CustomFeatureEnabled ("Enable Custom Effect", Float) = 0
+|
+|// ─ 数値パラメーター ────────────────────────────────────────────────────────
+|_CustomStrength ("Effect Strength", Range(0, 1)) = 0.5
+|_CustomSpeed ("Animation Speed", Float) = 1.0
+|_CustomAmount ("Animation Amount", Float) = 0.05
+|_CustomPower ("Power / Exponent", Range(0.1, 10)) = 3.0
+|
+|// ─ 色パラメーター ──────────────────────────────────────────────────────────
+|_CustomEffectColor ("Effect Color", Color) = (1, 1, 1, 1)
+|_CustomEmissiveColor ("Emissive Color", [HDR] Color) = (1, 1, 1, 1)
+|
+|// ─ テクスチャ ──────────────────────────────────────────────────────────────
+|_CustomMaskTex ("Mask Texture (R=Mask)", 2D) = "white" {}
+|// パッキングされたマスクの例
+|// _CustomPackedMasks ("Packed Masks (R=Mask1, G=Mask2, B=Mask3)", 2D) = "white" {}
+|
+|// ─ ベクター ────────────────────────────────────────────────────────────────
+|_CustomDirection ("Direction Vector", Vector) = (0, 1, 0, 0)
+
+// =============================================================================
+// 使用可能な型:
+//   Float        : 小数（スライダーなし）
+//   Range(min,max): 小数（スライダー付き）
+//   Int          : 整数
+//   Color        : RGBAカラーピッカー
+//   [HDR] Color  : HDRカラーピッカー（1.0超え可）
+//   2D           : テクスチャスロット（"white"/"black"/"gray"/"bump" etc.）
+//   Vector       : float4ベクター
+//
+// 禁止:
+//   [Toggle] _EnableXxx ("...", Float) = 0  ← シェーダーキーワードが生成される！
+//   代わりに Float で定義して HLSL 内で if 文を使う
+// =============================================================================
