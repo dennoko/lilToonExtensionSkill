@@ -21,24 +21,23 @@ VRChat向け [lilToon](https://github.com/lilxyzw/lilToon) 2.x カスタム拡�
 
 ## インストール
 
-### Plugin Marketplace経由（推奨）
+公式マーケットプレイスを経由せず、本リポジトリ（カスタムマーケットプレイス）から直接インストールします。
 
-Claude Codeのマーケットプレイス設定に以下を追加してください:
+### Claude Code CLIからインストールする場合（ターミナル）
 
-```
-https://raw.githubusercontent.com/dennoko/lilToonExtensionSkill/main/marketplace.json
-```
+```bash
+# マーケットプレイスとして本リポジトリを追加
+claude plugin marketplace add https://raw.githubusercontent.com/dennoko/lilToonExtensionSkill/main/marketplace.json
 
-その後、プラグインをインストール:
-
-```
-/plugin install liltoon-extension-skill
+# スキルをインストール
+claude plugin install liltoon-extension-skill
 ```
 
-### 直接インストール
+### Claude Code 起動中（REPL）からインストールする場合
 
 ```
-/plugin install https://github.com/dennoko/lilToonExtensionSkill
+> /plugin marketplace add https://raw.githubusercontent.com/dennoko/lilToonExtensionSkill/main/marketplace.json
+> /plugin install liltoon-extension-skill
 ```
 
 ## 使い方
